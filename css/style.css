@@ -260,3 +260,6 @@ body.actions-visible .assistant-launch,body.actions-visible .whatsapp-float{opac
 .focus-section .card h1,.focus-section .card h2,.focus-section .card h3{color:#141413}
 .focus-section .card p,.focus-section .card li{color:#5c5a54}
 .focus-section .card .card-index{display:inline-block;color:#98452F;font-weight:800;letter-spacing:.08em}
+.about-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,280px);align-items:center;gap:clamp(24px,5vw,72px)}
+.about-portrait{display:block;width:100%;max-width:280px;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--line);box-shadow:0 16px 36px rgba(20,20,19,.12)}
+@media(max-width:760px){.about-hero-layout{grid-template-columns:1fr}.about-portrait{width:min(52vw,200px);justify-self:center;order:-1}}
