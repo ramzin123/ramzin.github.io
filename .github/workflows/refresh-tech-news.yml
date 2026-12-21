@@ -1,0 +1,28 @@
+name: Refresh technology headlines
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out portfolio
+        uses: actions/checkout@v4
+      - name: Refresh official RSS headlines
+        run: python3 scripts/update_tech_news.py
+        working-directory: .
+      - name: Save changed headlines
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tech-news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh technology headlines"
+            git push
+          fi

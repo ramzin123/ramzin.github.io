@@ -1,0 +1,1 @@
+(()=>{if(!location.pathname.startsWith('/admin'))fetch('/api/public/analytics',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname,event:'pageview'})}).catch(()=>{})})();
