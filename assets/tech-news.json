@@ -1,4 +1,101 @@
 {
-  "updatedAt": "2026-11-20T22:10:00.536043+00:00",
-  "items": []
+  "updatedAt": "2026-12-22T00:37:31.058775+00:00",
+  "items": [
+    {
+      "source": "AWS News Blog",
+      "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+      "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
+      "publishedAt": "Wed, 18 Nov 2026 19:39:07 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "publishedAt": "Wed, 16 Dec 2026 17:31:44 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS helps agents do more with your data",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "publishedAt": "Wed, 02 Dec 2026 16:31:02 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
+      "publishedAt": "Tue, 24 Nov 2026 15:39:59 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
+      "url": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/",
+      "publishedAt": "Tue, 17 Nov 2026 17:06:43 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "publishedAt": "Tue, 15 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "publishedAt": "Tue, 01 Dec 2026 17:52:24 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS is making a higher standard of security possible",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "publishedAt": "Tue, 01 Dec 2026 16:32:44 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS builds new paths from idea to app for developers",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "publishedAt": "Tue, 01 Dec 2026 03:30:48 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "publishedAt": "Thu, 17 Dec 2026 23:34:10 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "publishedAt": "Thu, 10 Dec 2026 22:01:44 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "publishedAt": "Thu, 10 Dec 2026 01:36:41 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "publishedAt": "Mon, 21 Dec 2026 17:30:16 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "AWS News Blog",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "publishedAt": "Mon, 14 Dec 2026 16:30:02 +0000"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000"
+    }
+  ]
 }
