@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:36:30.383401+00:00",
+  "updatedAt": "2026-12-28T22:29:13.684849+00:00",
   "items": [
     {
       "source": "AWS News Blog",
@@ -69,9 +69,9 @@
     },
     {
       "source": "GitHub Blog",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "publishedAt": "Thu, 10 Dec 2026 22:01:44 +0000"
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "publishedAt": "Mon, 28 Dec 2026 16:00:00 +0000"
     },
     {
       "source": "GitHub Blog",
