@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:09:23.438144+00:00",
+  "updatedAt": "2026-12-29T19:58:45.179765+00:00",
   "items": [
     {
       "source": "AWS News Blog",
@@ -20,6 +20,12 @@
       "publishedAt": "Wed, 02 Dec 2026 16:31:02 +0000"
     },
     {
+      "source": "GitHub Blog",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "publishedAt": "Tue, 29 Dec 2026 16:00:00 +0000"
+    },
+    {
       "source": "AWS News Blog",
       "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
@@ -36,12 +42,6 @@
       "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
       "url": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/",
       "publishedAt": "Tue, 17 Nov 2026 17:06:43 +0000"
-    },
-    {
-      "source": "GitHub Blog",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "publishedAt": "Tue, 15 Dec 2026 16:00:00 +0000"
     },
     {
       "source": "AWS News Blog",
