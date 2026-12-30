@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T06:29:44.375070+00:00",
+  "updatedAt": "2026-12-30T19:33:14.863342+00:00",
   "items": [
+    {
+      "source": "GitHub Blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "publishedAt": "Wed, 30 Dec 2026 16:00:00 +0000"
+    },
     {
       "source": "AWS News Blog",
       "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
       "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
       "publishedAt": "Wed, 18 Nov 2026 19:39:07 +0000"
-    },
-    {
-      "source": "GitHub Blog",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "publishedAt": "Wed, 16 Dec 2026 17:31:44 +0000"
     },
     {
       "source": "AWS News Blog",
